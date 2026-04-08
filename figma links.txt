@@ -1,0 +1,4 @@
+basic crop care app ui :  https://www.figma.com/design/L25PlUZd2jtfpKBJfi9Ptu/Crop-Care?node-id=0-1&t=zErruUcZa6PRYQil-1
+
+basic app ui : 
+https://www.figma.com/design/gKfdYm9X35LSHGWsHWRgoo/Water-Benders?node-id=0-1&t=xC7aTNYdLb9u7fZ4-1
