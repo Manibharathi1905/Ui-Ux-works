@@ -2,3 +2,5 @@ basic crop care app ui :  https://www.figma.com/design/L25PlUZd2jtfpKBJfi9Ptu/Cr
 
 basic app ui : 
 https://www.figma.com/design/gKfdYm9X35LSHGWsHWRgoo/Water-Benders?node-id=0-1&t=xC7aTNYdLb9u7fZ4-1
+
+Ai Assit web: https://www.figma.com/make/JLaxifQG6fSkEwSGcnmioy/Ai-Assit?fullscreen=1&t=souQE2WTpZftypcF-1
